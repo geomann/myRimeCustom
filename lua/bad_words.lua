@@ -3,6 +3,7 @@
 local blocked = {
   ["手机商"] = true,
   ["三个丶"] = true,
+  ["台磅"] = true,
 }
 
 return function(input, env)
